@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-slim-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP server that reduces Codex CLI token usage via sliced file reads, compact trees, and log folding."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+codex-slim-mcp = "codex_slim_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
